@@ -39,7 +39,7 @@
     "remark-budoux": "1.0.0",
     "remark-directive": "4.0.0",
     "remark-link-card-plus": "0.9.1",
-    "rollup": "4.69.0",
+    "rollup": "4.70.0",
     "sass": "1.108.2",
     "sharp": "0.35.6",
     "simple-git": "4.1.0",
@@ -55,10 +55,10 @@
     "@types/node": "26.6.11",
     "@unocss/astro": "66.13.1",
     "@unocss/reset": "66.13.1",
-    "concurrently": "10.0.7",
+    "concurrently": "10.1.0",
     "jiti": "2.7.0",
     "lint-staged": "17.6.3",
-    "oxfmt": "0.80.0",
+    "oxfmt": "0.81.0",
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2009",
     "simple-git-hooks": "2.14.0",
@@ -69,6 +69,6 @@
     "typescript": "7.0.2",
     "unocss": "66.13.1",
     "unocss-language-server": "0.1.9",
-    "wrangler": "4.169.1"
+    "wrangler": "4.171.0"
   }
 }
