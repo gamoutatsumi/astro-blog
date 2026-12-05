@@ -59,7 +59,7 @@
     "jiti": "2.7.0",
     "lint-staged": "17.6.3",
     "oxfmt": "0.81.0",
-    "oxlint": "1.95.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "simple-git-hooks": "2.14.0",
     "textlint": "16.1.4",
