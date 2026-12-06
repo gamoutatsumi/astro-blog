@@ -22,7 +22,7 @@
     "@astrojs/rss": "4.0.20",
     "@astrojs/sitemap": "3.7.7",
     "@expressive-code/plugin-line-numbers": "0.44.4",
-    "@fontsource/noto-sans-jp": "5.3.1",
+    "@fontsource/noto-sans-jp": "5.3.2",
     "@napi-rs/canvas": "1.2.1",
     "@popperjs/core": "2.11.8",
     "@remark-embedder/core": "3.0.3",
