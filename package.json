@@ -53,8 +53,8 @@
     "@astrojs/ts-plugin": "1.11.1",
     "@textlint/textlint-plugin-markdown": "16.1.4",
     "@types/node": "26.6.12",
-    "@unocss/astro": "66.13.1",
-    "@unocss/reset": "66.13.1",
+    "@unocss/astro": "66.14.0",
+    "@unocss/reset": "66.14.0",
     "concurrently": "10.1.0",
     "jiti": "2.7.0",
     "lint-staged": "17.7.0",
@@ -67,7 +67,7 @@
     "textlint-rule-preset-ja-spacing": "3.1.0",
     "textlint-rule-preset-ja-technical-writing": "12.1.0",
     "typescript": "7.0.2",
-    "unocss": "66.13.1",
+    "unocss": "66.14.0",
     "unocss-language-server": "0.1.9",
     "wrangler": "4.173.1"
   }
