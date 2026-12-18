@@ -58,17 +58,17 @@
     "concurrently": "10.1.0",
     "jiti": "2.7.0",
     "lint-staged": "17.7.0",
-    "oxfmt": "0.82.0",
+    "oxfmt": "0.83.0",
     "oxlint": "1.97.0",
-    "oxlint-tsgolint": "7.0.2009",
+    "oxlint-tsgolint": "7.1.2000",
     "simple-git-hooks": "2.14.0",
     "textlint": "16.1.4",
     "textlint-filter-rule-comments": "1.3.0",
     "textlint-rule-preset-ja-spacing": "3.1.0",
     "textlint-rule-preset-ja-technical-writing": "12.1.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "unocss": "66.14.0",
     "unocss-language-server": "0.1.9",
-    "wrangler": "4.173.1"
+    "wrangler": "4.176.0"
   }
 }
